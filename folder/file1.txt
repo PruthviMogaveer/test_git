@@ -1,3 +1,5 @@
 new changes
 
-new bug fixes
+
+bug fix from bug-fix branch
+
